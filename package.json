@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "game-saving-loader-promises",
   "version": "1.0.0",
   "type": "module",
@@ -26,3 +27,7 @@
   "author": "",
   "license": "ISC"
 }
+=======
+    "type": "module"
+}
+>>>>>>> a7c051a32560a37695112ea30bbec11480e2f8d5

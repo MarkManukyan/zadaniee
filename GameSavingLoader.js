@@ -11,4 +11,13 @@ export default class GameSavingLoader {
       throw error;
     }
   }
+  static async load() {
+    try {
+      const data = await read();
+      const parsedData = await json(data);
+      return JSON.parse(parsedData);
+    } catch (error) {
+      throw new Error(`Ошибка загрузки сохранения: ${error.message}`);
+    }
+  }
 }
