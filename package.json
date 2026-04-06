@@ -1,12 +1,9 @@
 {
-<<<<<<< HEAD
   "name": "game-saving-loader-promises",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "webpack",
-    "lint": "eslint . --fix",
-    "test": "jest --coverage"
+    "start": "node src/app.js"
   },
   "devDependencies": {
     "@babel/core": "^7.29.0",
@@ -19,7 +16,7 @@
     "webpack-cli": "^5.1.4"
   },
   "description": "",
-  "main": "app.js",
+  "main": "src/app.js",
   "directories": {
     "test": "tests"
   },
@@ -27,7 +24,3 @@
   "author": "",
   "license": "ISC"
 }
-=======
-    "type": "module"
-}
->>>>>>> a7c051a32560a37695112ea30bbec11480e2f8d5
